@@ -1,0 +1,8 @@
+package com.shelf.exception;
+
+public class DuplicateIsbnException extends RuntimeException {
+
+    public DuplicateIsbnException(String message) {
+        super(message);
+    }
+}
